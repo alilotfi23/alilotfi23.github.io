@@ -1,0 +1,10 @@
+title: Ali Lotfi
+url: https://alilotfi23.github.io
+baseurl: ""
+markdown: kramdown
+permalink: /articles/:year/:month/:day/:title/
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
