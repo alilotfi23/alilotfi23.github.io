@@ -39,3 +39,6 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;ba
 .whoami-output{color:var(--yellow)!important;font-size:16px;font-weight:700}
 @media(max-width:850px){.career-group{grid-template-columns:132px minmax(0,1fr);gap:14px}.career-era h3{font-size:22px}.career-records .job{padding:19px}}
 @media(max-width:540px){.career-timeline{gap:27px}.career-group{grid-template-columns:minmax(0,1fr);gap:12px}.career-era{padding-top:10px}.career-era h3{margin:4px 0;font-size:24px}.career-records{margin-left:5px;padding-left:13px}.career-records .job{padding:16px}.career-records .job::before{left:-19px;top:24px}.career-meta{gap:5px;margin-bottom:10px;flex-direction:column}.career-records .role{font-size:13px}.career-records .desc{font-size:14px}.whoami-output{font-size:14px}}
+
+/* High-contrast cyberpunk career dates */
+#experience .career-era h3,#experience .career-date,#experience .career-date time,#experience .job-date time{color:#f9ed45!important;font-weight:700;text-shadow:0 0 12px #f9ed4529}
